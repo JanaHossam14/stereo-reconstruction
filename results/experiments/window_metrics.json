@@ -4,7 +4,7 @@
       "frame_index": 20,
       "source_frame": 190,
       "window_size": 5,
-      "matching_seconds": 0.9501271999906749,
+      "matching_seconds": 0.18535316699853865,
       "raw": {
         "eligible_pixels": 79193,
         "valid_pixels": 79193,
@@ -32,7 +32,7 @@
       "frame_index": 20,
       "source_frame": 190,
       "window_size": 9,
-      "matching_seconds": 0.8991789000574499,
+      "matching_seconds": 0.17854854200413683,
       "raw": {
         "eligible_pixels": 79193,
         "valid_pixels": 79193,
@@ -60,7 +60,7 @@
       "frame_index": 20,
       "source_frame": 190,
       "window_size": 15,
-      "matching_seconds": 0.6051344000734389,
+      "matching_seconds": 0.17523112500202842,
       "raw": {
         "eligible_pixels": 79193,
         "valid_pixels": 79193,
@@ -88,7 +88,7 @@
       "frame_index": 32,
       "source_frame": 214,
       "window_size": 5,
-      "matching_seconds": 0.6699914000928402,
+      "matching_seconds": 0.18328099999780534,
       "raw": {
         "eligible_pixels": 77814,
         "valid_pixels": 77814,
@@ -116,7 +116,7 @@
       "frame_index": 32,
       "source_frame": 214,
       "window_size": 9,
-      "matching_seconds": 0.7630038000643253,
+      "matching_seconds": 0.17878087499411777,
       "raw": {
         "eligible_pixels": 77814,
         "valid_pixels": 77814,
@@ -144,7 +144,7 @@
       "frame_index": 32,
       "source_frame": 214,
       "window_size": 15,
-      "matching_seconds": 0.7592796999961138,
+      "matching_seconds": 0.17661758299800567,
       "raw": {
         "eligible_pixels": 77814,
         "valid_pixels": 77814,
@@ -192,7 +192,7 @@
         "correct_within_2px": 115492,
         "sum_absolute_error_px": 247434.63514566422
       },
-      "mean_matching_seconds": 0.8100593000417575
+      "mean_matching_seconds": 0.184317083498172
     },
     {
       "window_size": 9,
@@ -216,7 +216,7 @@
         "correct_within_2px": 127088,
         "sum_absolute_error_px": 210198.4075512886
       },
-      "mean_matching_seconds": 0.8310913500608876
+      "mean_matching_seconds": 0.1786647084991273
     },
     {
       "window_size": 15,
@@ -240,7 +240,7 @@
         "correct_within_2px": 128273,
         "sum_absolute_error_px": 212844.83515787125
       },
-      "mean_matching_seconds": 0.6822070500347763
+      "mean_matching_seconds": 0.17592435400001705
     }
   ],
   "chosen_window": 9,

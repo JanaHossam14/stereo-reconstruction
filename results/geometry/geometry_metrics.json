@@ -9,13 +9,13 @@
   ],
   "point_count": 20,
   "valid_triangulated": 20,
-  "projection_mean_px": 3.7872303891367494e-14,
-  "projection_max_px": 1.449228509952941e-13,
-  "epipolar_mean_px": 4.808539549697166e-06,
-  "epipolar_max_px": 1.0228121723680044e-05,
-  "triangulation_mean_reprojection_px": 1.9159676131994553e-13,
-  "triangulation_max_reprojection_px": 5.123796534383003e-13,
-  "triangulation_mean_3d_error_m": 1.338808375007316e-13,
+  "projection_mean_px": 3.6994867271336884e-14,
+  "projection_max_px": 1.4210854715202004e-13,
+  "epipolar_mean_px": 4.8085395654103706e-06,
+  "epipolar_max_px": 1.0228122006852381e-05,
+  "triangulation_mean_reprojection_px": 1.983478908945658e-13,
+  "triangulation_max_reprojection_px": 8.630096573761521e-13,
+  "triangulation_mean_3d_error_m": 9.944270843847939e-14,
   "F": [
     [
       -1.7918538021304218e-07,
@@ -28,7 +28,7 @@
       -0.009784829219162308
     ],
     [
-      -0.00476459194761636,
+      -0.004764591947616361,
       0.02023982698211324,
       -0.9997227395802982
     ]
@@ -36,32 +36,32 @@
   "noise_experiment": [
     {
       "pixel_noise_std": 0.0,
-      "median_3d_error_m": 8.500055035574013e-14,
-      "p90_3d_error_m": 3.22793929985823e-13,
+      "median_3d_error_m": 6.2017835061081e-14,
+      "p90_3d_error_m": 1.575726846956847e-13,
       "valid_count": 400
     },
     {
       "pixel_noise_std": 0.25,
-      "median_3d_error_m": 0.2790932979074479,
-      "p90_3d_error_m": 1.1596321638013867,
+      "median_3d_error_m": 0.279093297907441,
+      "p90_3d_error_m": 1.159632163801313,
       "valid_count": 400
     },
     {
       "pixel_noise_std": 0.5,
-      "median_3d_error_m": 0.4845848538663303,
-      "p90_3d_error_m": 2.2057366045877256,
+      "median_3d_error_m": 0.4845848538663924,
+      "p90_3d_error_m": 2.205736604587819,
       "valid_count": 400
     },
     {
       "pixel_noise_std": 1.0,
-      "median_3d_error_m": 1.0340469373990167,
-      "p90_3d_error_m": 3.9064310331318026,
+      "median_3d_error_m": 1.034046937398994,
+      "p90_3d_error_m": 3.9064310331317302,
       "valid_count": 400
     },
     {
       "pixel_noise_std": 2.0,
-      "median_3d_error_m": 2.088121279746184,
-      "p90_3d_error_m": 8.146054060798866,
+      "median_3d_error_m": 2.088121279746124,
+      "p90_3d_error_m": 8.146054060798802,
       "valid_count": 400
     }
   ]
